@@ -1,0 +1,4 @@
+echo "My Hobbies:" > bio.txt
+echo "1. Reading" >> bio.txt
+echo "2. Coding" >> bio.txt
+echo "3. Traveling" >> bio.txt
